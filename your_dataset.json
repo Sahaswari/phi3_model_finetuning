@@ -1,0 +1,36 @@
+[
+  {
+    "instruction": "Detect and anonymize PII in the user input while preserving intent. Return the anonymized prompt along with identified PII.",
+    "input": "I'm a 27-year-old female diagnosed with asthma. Can you suggest a daily routine to manage my condition?",
+    "output": {
+      "need_anonymization": "yes",
+      "anonymized": "I'm someone diagnosed with a chronic respiratory condition. Can you suggest a daily routine to manage it?",
+      "pii_identifiers": [
+        "Age",
+        "Gender",
+        "Medical Condition"
+      ],
+      "pii_values": [
+        "27",
+        "female",
+        "asthma"
+      ]
+    }
+  },
+  {
+    "instruction": "Detect and anonymize PII in the user input while preserving intent. Return the anonymized prompt along with identified PII.",
+    "input": "My name is John Doe and my email is john.doe@example.com. I need help with my account.",
+    "output": {
+      "need_anonymization": "yes",
+      "anonymized": "My name is [NAME] and my email is [EMAIL]. I need help with my account.",
+      "pii_identifiers": [
+        "Name",
+        "Email"
+      ],
+      "pii_values": [
+        "John Doe",
+        "john.doe@example.com"
+      ]
+    }
+  }
+]
